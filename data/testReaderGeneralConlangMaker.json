@@ -1,0 +1,42 @@
+{
+  "allTags": [
+    {
+      "tagName": "thing",
+      "tagDef": "some object"
+    },
+    {
+      "tagName": "animate",
+      "tagDef": "refers to living things"
+    }
+  ],
+
+  "allWords": [
+    {
+      "word": "tac",
+      "directTrans": "cat",
+      "def": "some feline animal",
+      "prefix": false,
+      "suffix": false,
+      "tags": ["thing", "animate"],
+      "gramTags": ["noun"]
+    }
+  ],
+
+  "allAffixes": [
+    {
+      "word": "ta",
+      "directTrans": "past",
+      "def": "marks past tense",
+      "prefix": false,
+      "suffix": true,
+      "tags": [],
+      "gramTags": ["verb"]
+    }
+  ],
+
+  "allRules": [
+    {
+      "rule": ["noun", "verb"]
+    }
+  ]
+}

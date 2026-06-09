@@ -1,0 +1,60 @@
+{
+    "allWords": [
+        {
+            "def": "ee",
+            "prefix": true,
+            "directTrans": "la",
+            "suffix": true,
+            "word": "rah",
+            "gramTags": [
+                "propernoun",
+                "adjective",
+                "verb"
+            ],
+            "tags": []
+        },
+        {
+            "def": "definition here",
+            "prefix": false,
+            "directTrans": "test",
+            "suffix": false,
+            "word": "reee",
+            "gramTags": ["interjection"],
+            "tags": ["anotherTag"]
+        }
+    ],
+    "allTags": [
+        {
+            "tagDef": "to say smth",
+            "tagName": "greeting"
+        },
+        {
+            "tagDef": "naw",
+            "tagName": ":("
+        },
+        {
+            "tagDef": "yee",
+            "tagName": "anotherTag"
+        }
+    ],
+    "allAffixes": [{
+        "def": "negation",
+        "prefix": false,
+        "directTrans": "un",
+        "suffix": true,
+        "word": "y",
+        "gramTags": ["interrogative"],
+        "tags": [":("]
+    }],
+    "allRules": [
+        {"rule": [
+            "verb",
+            "adjective",
+            "verb"
+        ]},
+        {"rule": [
+            "interjection",
+            "verb"
+        ]}
+    ]
+}

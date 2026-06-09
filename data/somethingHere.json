@@ -1,0 +1,62 @@
+{
+    "allWords": [{
+        "def": "yee",
+        "prefix": false,
+        "directTrans": "hello",
+        "suffix": false,
+        "word": "testWord",
+        "gramTags": [
+            "adjective",
+            "determiner",
+            "adverb"
+        ],
+        "tags": [
+            "thing",
+            "yipee"
+        ]
+    }],
+    "allTags": [
+        {
+            "tagDef": "rah",
+            "tagName": "thing"
+        },
+        {
+            "tagDef": "rah",
+            "tagName": "yipee"
+        },
+        {
+            "tagDef": ":(",
+            "tagName": "nope"
+        }
+    ],
+    "allAffixes": [{
+        "def": "idk",
+        "prefix": true,
+        "directTrans": "erm",
+        "suffix": false,
+        "word": "testAffix",
+        "gramTags": [
+            "preposition",
+            "adverb"
+        ],
+        "tags": [
+            "thing",
+            "nope"
+        ]
+    }],
+    "allRules": [
+        {"rule": [
+            "determiner",
+            "adjective",
+            "adverb"
+        ]},
+        {"rule": [
+            "noun",
+            "propernoun"
+        ]},
+        {"rule": [
+            "determiner",
+            "adverb"
+        ]}
+    ]
+}

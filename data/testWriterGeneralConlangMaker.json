@@ -1,0 +1,44 @@
+{
+    "allWords": [{
+        "def": "greeting",
+        "prefix": true,
+        "directTrans": "hello",
+        "suffix": true,
+        "word": "olleh",
+        "gramTags": ["interjection"],
+        "tags": [
+            "greetings",
+            "thing"
+        ]
+    }],
+    "allTags": [
+        {
+            "tagDef": "what you say to people when you first see them",
+            "tagName": "greetings"
+        },
+        {
+            "tagDef": "expressing disagreement",
+            "tagName": "negative"
+        },
+        {
+            "tagDef": "idk what to put here",
+            "tagName": "thing"
+        }
+    ],
+    "allAffixes": [{
+        "def": "negation",
+        "prefix": true,
+        "directTrans": "un",
+        "suffix": true,
+        "word": "nu",
+        "gramTags": [],
+        "tags": [
+            "negative",
+            "thing"
+        ]
+    }],
+    "allRules": [{"rule": [
+        "interjection",
+        "interjection"
+    ]}]
+}

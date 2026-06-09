@@ -1,0 +1,54 @@
+{
+    "allWords": [
+        {
+            "def": "to be happy",
+            "prefix": true,
+            "directTrans": "happy",
+            "suffix": false,
+            "word": "dast",
+            "gramTags": [
+                "verb",
+                "propernoun"
+            ],
+            "tags": ["mood"]
+        },
+        {
+            "def": "yooo",
+            "prefix": true,
+            "directTrans": "yay",
+            "suffix": true,
+            "word": "lalala",
+            "gramTags": ["propernoun"],
+            "tags": ["vfghjk"]
+        },
+        {
+            "def": "dfiop",
+            "prefix": true,
+            "directTrans": "happy yay",
+            "suffix": true,
+            "word": "dastlalala",
+            "gramTags": ["interrogative"],
+            "tags": ["mood"]
+        }
+    ],
+    "name": "rust",
+    "allTags": [
+        {
+            "tagDef": "feeling idk",
+            "tagName": "mood"
+        },
+        {
+            "tagDef": "hjk",
+            "tagName": "vfghjk"
+        }
+    ],
+    "allAffixes": [],
+    "allRules": [
+        {"rule": [
+            "verb",
+            "verb",
+            "verb"
+        ]},
+        {"rule": ["conjunction"]}
+    ]
+}

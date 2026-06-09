@@ -1,0 +1,87 @@
+{
+    "allWords": [
+        {
+            "def": "ee",
+            "prefix": true,
+            "directTrans": "la",
+            "suffix": true,
+            "word": "rah",
+            "gramTags": [
+                "propernoun",
+                "adjective",
+                "verb"
+            ],
+            "tags": []
+        },
+        {
+            "def": "definition here",
+            "prefix": false,
+            "directTrans": "test",
+            "suffix": false,
+            "word": "reee",
+            "gramTags": ["interjection"],
+            "tags": ["anotherTag"]
+        },
+        {
+            "def": "a rock thats green",
+            "prefix": false,
+            "directTrans": "peridot",
+            "suffix": true,
+            "word": "alecafabrax",
+            "gramTags": [
+                "interjection",
+                "noun",
+                "location",
+                "pronoun"
+            ],
+            "tags": [
+                "anotherTag",
+                "rock"
+            ]
+        }
+    ],
+    "allTags": [
+        {
+            "tagDef": "to say smth",
+            "tagName": "greeting"
+        },
+        {
+            "tagDef": "naw",
+            "tagName": ":("
+        },
+        {
+            "tagDef": "yee",
+            "tagName": "anotherTag"
+        },
+        {
+            "tagDef": "something hard and not tasty",
+            "tagName": "rock"
+        }
+    ],
+    "allAffixes": [{
+        "def": "negation",
+        "prefix": false,
+        "directTrans": "un",
+        "suffix": true,
+        "word": "y",
+        "gramTags": ["interrogative"],
+        "tags": [":("]
+    }],
+    "allRules": [
+        {"rule": [
+            "verb",
+            "adjective",
+            "verb"
+        ]},
+        {"rule": [
+            "interjection",
+            "verb"
+        ]},
+        {"rule": [
+            "interjection",
+            "noun",
+            "adjective",
+            "verb"
+        ]}
+    ]
+}
