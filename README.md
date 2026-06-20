@@ -3,7 +3,7 @@
 ## CPSC 210 project
 
 ### What will the application do?
-- Be an *thing* for creating **your own conlang**.
+- Be a *thing* for creating **your own conlang**.
     -  Create core words, prefixes, suffixes, grammar rules and exceptions.
         - Have words set up like building blocks made of components, and sentences like buildings.
         - **Enforce grammar rules** by ordering around grammarTags.
